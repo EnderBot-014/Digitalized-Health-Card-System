@@ -79,5 +79,3 @@ Built using a Hybrid (Water-Scrum-Fall) lifecycle that combines an upfront locke
 - System Analyst: Defines the upfront relational schema, system architecture, and municipal health policy rules.
 - Lead Programmer: Executes repository initialization, card application flows, dynamic scheduling logic, and database triggers.
 - Quality Assurance (QA): Validates exception-handling workflows, verifies audit log timestamps, and enforces compliance through automated testing gates.
-
-Developed for CSPC-101: Software Engineering 1 at the College of Information and Computing Sciences, Zamboanga Peninsula Polytechnic State University, by Group 3B_Digital-Circuit.
