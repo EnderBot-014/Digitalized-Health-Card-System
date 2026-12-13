@@ -1,0 +1,15 @@
+# Hide the SQL / log / doc files and the private settings file from the web.
+<FilesMatch "\.(sql|log|md|ini|bak)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Never list folders (ignored harmlessly where the host does not allow it).
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>
